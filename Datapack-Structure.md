@@ -43,7 +43,7 @@ Then run `/datapack enable "file/your_compat_pack"` in-game, or reload with `/re
 To change drops or drop chances on an existing recipe, create a file at the exact same path as the original. 
 
 Example — override wheat seeds to drop more wheat:
-`data/agritechtwo/recipe/planter/crop/minecraft/wheat_seeds.json`
+`data/agritechtwo/recipe/planter/crop/minecraft/wheat.json`
 
 ```json
 {
