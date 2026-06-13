@@ -6,7 +6,7 @@ All planter and raised bed recipes are JSON files loaded from `data/<namespace>/
 
 **Type:** `agritechtwo:crop`
 
-**File location:** `data/agritechtwo/recipe/planter/crops/<mod_id>/<seed_name>.json`
+**File location:** `data/agritechtwo/recipe/planter/crop/<mod_id>/<seed_name>.json`
 
 ```json
 {
@@ -51,7 +51,7 @@ Drop Entry Fields
 ## Tree Recipe
 Type: `agritechtwo:tree`
 
-File location: `data/agritechtwo/recipe/planter/trees/<mod_id>/<sapling_name>.json`
+File location: `data/agritechtwo/recipe/planter/tree/<mod_id>/<sapling_name>.json`
 
 ```json
 {
