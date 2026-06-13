@@ -14,11 +14,11 @@ your_compat_pack/
         │       └── soil_modifiers          ← soil growth modifiers
         └── recipe/
             └── planter/
-                ├── crops/
+                ├── crop/
                 │   └── yourmod/
                 │       ├── seed_one.json
                 │       └── seed_two.json
-                └── trees/
+                └── tree/
                     └── yourmod/
                         └── sapling_one.json
 ```
@@ -43,7 +43,7 @@ Then run `/datapack enable "file/your_compat_pack"` in-game, or reload with `/re
 To change drops or drop chances on an existing recipe, create a file at the exact same path as the original. 
 
 Example — override wheat seeds to drop more wheat:
-`data/agritechtwo/recipe/planter/crops/minecraft/wheat_seeds.json`
+`data/agritechtwo/recipe/planter/crop/minecraft/wheat_seeds.json`
 
 ```json
 {
@@ -64,6 +64,25 @@ Example — override wheat seeds to drop more wheat:
       "min": 1,
       "max": 2,
       "chance": 0.4
+    }
+  ]
+}
+```
+or override MA air seeds to drop more essences and no seeds:
+`data/agritechtwo/recipe/planter/crop/mysticalagriculture/air_seeds.json`
+```json
+{
+  "type": "agritechtwo:crop",
+  "seed": "mysticalagriculture:air_seeds",
+  "soils": [
+    "#agritechtwo:ma_tier1_soils"
+  ],
+  "drops": [
+    {
+      "item": "mysticalagriculture:air_essence",
+      "min": 6,
+      "max": 12,
+      "chance": 1.0
     }
   ]
 }
