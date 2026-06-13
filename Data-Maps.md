@@ -30,7 +30,7 @@ Field
 
 ### Soil Modifier Data Map
 
-Assigns a growth speed modifier to a soil block. Only affects the block's growth rate — does not make the block a valid soil on its own (add it to the appropriate tag for that).
+Assigns a growth speed modifier to a soil block. Only affects the block's growth rate — does not make the block a valid soil on its own (add it to the appropriate tag for that). You can override existing growth modifiers here too.
 
 File path: `data/agritechtwo/data_maps/item/soil_modifiers.json`
 
