@@ -1,7 +1,7 @@
 Data maps assign properties to items without modifying recipes. AT2 uses two data maps: **fertilizers** and **soil modifiers**.
 ---
 ## Fertilizer Data Map
-Registers an item as a valid fertilizer and sets its speed and yield multipliers.
+Registers an item as a valid fertilizer and sets its speed and yield multipliers. You can override existing fertilizer speed and yield multipliers here too.
 **File path:** `data/agritechtwo/data_maps/item/fertilizers.json`
 ```json
 {
@@ -30,7 +30,7 @@ Field
 
 ### Soil Modifier Data Map
 
-Assigns a growth speed modifier to a soil block. Only affects the block's growth rate — does not make the block a valid soil on its own (add it to the appropriate tag for that). You can override existing growth modifiers here too.
+Assigns a growth speed modifier to a soil block. Only affects the block's growth rate — does not make the block a valid soil on its own (add it to the appropriate tag for that). You can override existing soil growth modifiers here too.
 
 File path: `data/agritechtwo/data_maps/item/soil_modifiers.json`
 
