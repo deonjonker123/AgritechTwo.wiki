@@ -5,6 +5,6 @@ This wiki covers everything you need to add support for new mods — crops, tree
 ## Pages
 
 - [Recipe Format](Recipe-Format)
-- [Soil Tags](Soil-Tags)
+- [Soils](Soils)
 - [Data Maps](Data-Maps)
 - [Datapack Structure](Datapack-Structure)
