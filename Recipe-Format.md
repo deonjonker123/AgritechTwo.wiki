@@ -87,3 +87,76 @@ Tree recipes use sapling instead of seed. The field names for drops are identica
 ## Notes
 * Soils can be a mix of tag references (#namespace:tag) and individual item IDs. Use tag references wherever possible — they automatically pick up new entries without recipe changes.
 * The chance field on drops is independent per entry. Multiple drops can all fire on the same harvest.
+
+### Recipe format for 1.21.1
+Crop recipe
+```json
+{
+  "type": "agritechtwo:crop",
+  "seed": {
+    "item": "modid:seed_item"
+  },
+  "soils": [
+    {
+      "tag": "agritechtwo:farmland_soils"
+    },
+    {
+      "tag": "agritechtwo:dirt_soils"
+    }
+  ],
+  "drops": [
+    {
+      "item": "modid:item_drop",
+      "min": 1,
+      "max": 3,
+      "chance": 1.0
+    },
+    {
+      "item": "modid:another_item_drop",
+      "min": 1,
+      "max": 1,
+      "chance": 0.3
+    }
+  ]
+}
+```
+Tree Recipe
+```json
+{
+  "type": "agritechtwo:tree",
+  "sapling": {
+    "item": "mod_id:sapling_item"
+  },
+  "soils": [
+    {
+      "tag": "agritechtwo:tree_soils"
+    }
+  ],
+  "drops": [
+    {
+      "item": "mod_id:drop_item",
+      "min": 1,
+      "max": 1,
+      "chance": 0.3
+    },
+    {
+      "item": "mod_id:another_drop_item",
+      "min": 4,
+      "max": 6,
+      "chance": 1.0
+    },
+    {
+      "item": "mod_id:another_drop_item",
+      "min": 1,
+      "max": 2,
+      "chance": 0.5
+    },
+    {
+      "item": "mod_id:another_drop_item",
+      "min": 1,
+      "max": 1,
+      "chance": 1.0
+    }
+  ]
+}
+```
